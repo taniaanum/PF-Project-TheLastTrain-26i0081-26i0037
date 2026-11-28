@@ -167,16 +167,17 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
       else if(stringEquals(command,"move"))
       {
       cin >> chosenfloor >> chosenroom;
-      if (cin.eof()) // no input and no chance of future input (the file ended)
+      if(!cin)
         {
-            break;
-        }
-      if (!cin) // letters were typed (cin switched itself off)
+        if (cin.eof()) 
+        break; 
+        else 
         {
-            cin.clear();              // switches cin back on
-            cin.ignore(1000, '\n');   // throws away the rest of the bad line
+            cin.clear();              
+            cin.ignore(1000, '\n');  
             cout << "Please type two numbers.\n";
         }
+       }
         else // two numbers were read, so try the move
         {
           handleMoveCommand(chosenfloor, chosenroom, playerFloor, playerRoom, energy, time, horizontalConn, inventory, inventoryCount, emergencyTripsLeft,objectives[OBJ_LIFT2_ACTIVE]);
@@ -187,22 +188,43 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
 
       else if(stringEquals(command,"use"))
       {
-      cout << " use chosen";
+        char symbol;
+         if (!(cin >> symbol)) 
+         {
+           break;
+         }
+         handleUseCommand(symbol,playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,objectives);
+      
       }
 
       else if(stringEquals(command,"unlock"))
       {
-      cout << " unlock chosen";
+       char code[MAX_NAME_LEN] ;
+      if (!( cin.getline(code,MAX_NAME_LEN) ))
+      { if(!(cin.eof()))
+        {
+        cin.clear();
+        cin.ignore(10000,'\n');
+        }
+        code[0]='\0';
+
+      }
+      trimWhitespace(code);
+      if(handleUnlockCabinetCommand(code,playerFloor,playerRoom,objectives,score,
+        roomEntities,entityCounts[playerFloor-1][playerRoom-1]))
+        {
+          applyResourceDelta(energy,time,COST_ITEM_USE_ENERGY,COST_ITEM_USE_TIME);
+        }
       }
 
       else if(stringEquals(command,"board"))
       {
-      cout << " board chosen";
+        train_boarding(playerFloor,playerRoom,objectives,score);
       }
 
       else if(stringEquals(command,"save"))
       {
-      cout << " save chosen";
+      cout << " save chosen \n";
       }
 
       else if(stringEquals(command,"status"))
@@ -216,8 +238,29 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
         cin.ignore(10000,'\n');
        cout << "Invalid command. Type 'help' to see the list of available commands.\n";
       }
+      if(checkEndConditions(energy,time,objectives))
+      gameover = true ;
+
       }
-        
+      
+      if(gameover)
+      {
+      if (objectives[OBJ_MISSION_WON] )
+      {
+         objectives[OBJ_MISSION_FAILED]=false;
+        renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+        printHeader("VICTORY");
+      }
+      else 
+      {
+      objectives[OBJ_MISSION_FAILED]= true;
+        renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
+        printHeader("MISSION FAILED");   
+      }
+
+
+      }
+      
       }
       
     
@@ -330,20 +373,10 @@ int entityCount,bool objectives[NUM_OBJECTIVES], int& score)
         if(entityCount==0)
         cout << "nothing hhere \n";
         return true;
-      
-      
-
-     
-    
-    
-    
-    
-    
-    
-    
-    
-      
     }
+
+
+
 
 bool handleCollectCommand(char itemSymbol, int currentFloor, int currentRoom,int& energy, int& time, int& score,char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
  int& entityCount,char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,bool objectives[NUM_OBJECTIVES])
@@ -462,29 +495,32 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,int& en
      }
      else 
      {
-      cout << "Nothing happens";
+      cout << "Nothing happens \n";
       return false ;
     }
     }
     else
     {
-      cout << "Nothing happens";
+      cout << "Nothing happens \n";
       return false;
     }
 
  }
+
+
+
 
 bool handleUnlockCabinetCommand(const char* code, int currentFloor, int currentRoom,bool objectives[NUM_OBJECTIVES], int& score,
 char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],int& entityCount)
   {
     if (!(currentFloor==5 && currentRoom==1))
     {
-      cout << "No cabinet is present in this room";
+      cout << "No cabinet is present in this room \n";
       return false;
     }
     else if (objectives[OBJ_CABINET_UNLOCKED])
     {
-      cout << "The cabinet is already unlocked";
+      cout << "The cabinet is already unlocked \n";
       return false;
     }
     else if (verifyCabinetCode(code , objectives))
@@ -502,6 +538,9 @@ char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],int& entit
     return false;
 
 }  
+
+
+
 
 bool train_boarding(int currentFloor , int currentRoom , bool objectives[NUM_OBJECTIVES],int&score)
 {
@@ -528,6 +567,9 @@ bool train_boarding(int currentFloor , int currentRoom , bool objectives[NUM_OBJ
    return true ;
   }
 }
+
+
+
 
 bool checkEndConditions(int energy, int time, const bool objectives[NUM_OBJECTIVES])
 {

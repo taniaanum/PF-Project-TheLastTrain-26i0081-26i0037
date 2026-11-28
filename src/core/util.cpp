@@ -7,6 +7,7 @@
 #include "util.h"
 using namespace std;
 
+
 int clampInt(int val, int minVal, int maxVal){
    if (val<minVal) return minVal;
    if (val>maxVal) return maxVal;               
@@ -14,6 +15,21 @@ int clampInt(int val, int minVal, int maxVal){
 }
 
 void trimWhitespace(char* str){
+    if (str==nullptr)
+       return;
+    
+ int array_entry = 0 ;
+ while (str[array_entry] != '\0' && (str[array_entry] == ' ' || str[array_entry] == '\t' || str[array_entry] == '\r' || str[array_entry] == '\n'))
+ {
+  array_entry++;
+ }
+  int len = 0;
+  while (str[len]!='/0')
+  {
+    str[len];
+  }
+
+ 
 
 }
 

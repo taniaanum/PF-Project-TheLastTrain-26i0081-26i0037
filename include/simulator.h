@@ -42,6 +42,8 @@ bool handleUnlockCabinetCommand(const char* code, int currentFloor, int currentR
                                 char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                                 int& entityCount);
 
+bool train_boarding(int currentFloor , int currentRoom , bool objectives[NUM_OBJECTIVES],int&score);
+
 bool checkEndConditions(int energy, int time, const bool objectives[NUM_OBJECTIVES]);
 
 #endif // SIMULATOR_H
