@@ -1,0 +1,318 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Simulation started. Player enter your coordinates floor and room (e.g., 1 1 for Floor 1, Room 1): 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Available commands:
+  move <floor> <room> - Move to a specified floor and room.
+  inspect - (to reveal the hidden clue digits).
+  collect <item_symbol> - Collect an item from the current room.
+  use <item_symbol> - Use an item from your inventory.
+  unlock <code> - Attempt to unlock the cabinet with a code.
+  board - Board the train (in F5-R2, needs the Train Key)..
+  save - Save the current game state to a file.
+  load - Load a game state from a file.
+  map - Display the ASCII representation of the building.
+  status - Display the current objectives checklist.
+  help - Display this list of commands.
+  quit - Exit the simulation.
+Location: F4-R2
+Energy: 100/100   Time: 50/50   Score: 0
+Inventory: empty
+Emergency Trips Left: 0
+  [%] Medical Kit
+  [$] Emergency Access Card
+Enter command : Location: F4-R2
+Energy: 99/100   Time: 49/50   Score: 0
+Inventory:  [%] Medical Kit
+Emergency Trips Left: 0
+  [$] Emergency Access Card
+Enter command : Location: F4-R2
+Energy: 98/100   Time: 48/50   Score: 0
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+ Nothing in plain sight
+Enter command : Location: F4-R1
+Energy: 95/100   Time: 46/50   Score: 0
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+  [!] Injured Passenger
+Enter command : Location: F4-R1
+Energy: 94/100   Time: 45/50   Score: 100
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+  [!] Injured Passenger
+Enter command : Location: F5-R1
+Energy: 92/100   Time: 44/50   Score: 100
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+  [^] Cabinet Train Key
+Enter command : 7 - Clue 7
+you found clue digit 7  
+ ^ - Cabinet Train Key
+Location: F5-R1
+Energy: 91/100   Time: 43/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+  [^] Cabinet Train Key
+Enter command : Location: F5-R2
+Energy: 89/100   Time: 42/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+ Nothing in plain sight
+Enter command : Location: F5-R3
+Energy: 87/100   Time: 41/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card
+Emergency Trips Left: 3
+  [@] Cat Carrier
+Enter command : Location: F5-R3
+Energy: 86/100   Time: 40/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 3
+ Nothing in plain sight
+Enter command : Location: F5-R4
+Energy: 83/100   Time: 38/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 3
+  [&] Observation Token
+Enter command : the item is an Instant bonus 
+Location: F5-R4
+Energy: 83/100   Time: 50/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 3
+ Nothing in plain sight
+Enter command : Location: F4-R4
+Energy: 79/100   Time: 47/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 2
+ Nothing in plain sight
+Enter command : Location: F4-R3
+Energy: 77/100   Time: 46/50   Score: 110
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 2
+ Nothing in plain sight
+Enter command : 2 - Clue 2
+you found clue digit 2  
+Location: F4-R3
+Energy: 76/100   Time: 45/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 2
+ Nothing in plain sight
+Enter command : Location: F4-R4
+Energy: 74/100   Time: 44/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 2
+ Nothing in plain sight
+Enter command : Location: F2-R4
+Energy: 70/100   Time: 41/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R3
+Energy: 68/100   Time: 40/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 1
+  [\] Emergency Toolkit
+Enter command : the item is an Instant bonus 
+Location: F2-R3
+Energy: 83/100   Time: 40/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F1-R2
+Energy: 79/100   Time: 37/50   Score: 120
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier
+Emergency Trips Left: 1
+  [<] Master Key
+Enter command : Location: F1-R2
+Energy: 78/100   Time: 36/50   Score: 130
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F1-R1
+Energy: 75/100   Time: 34/50   Score: 130
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R1
+Energy: 73/100   Time: 33/50   Score: 130
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F3-R1
+Energy: 71/100   Time: 32/50   Score: 130
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F3-R2
+Energy: 69/100   Time: 31/50   Score: 130
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+  [*] Fuse
+Enter command : 4 - Clue 4
+you found clue digit 4  
+* - Fuse
+Location: F3-R2
+Energy: 68/100   Time: 30/50   Score: 140
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key
+Emergency Trips Left: 1
+  [*] Fuse
+Enter command : Location: F3-R2
+Energy: 67/100   Time: 29/50   Score: 140
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F3-R3
+Energy: 64/100   Time: 27/50   Score: 140
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse
+Emergency Trips Left: 1
+  [~] Cat
+Enter command : Location: F3-R3
+Energy: 63/100   Time: 26/50   Score: 240
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse
+Emergency Trips Left: 1
+  [~] Cat
+Enter command : Location: F3-R4
+Energy: 61/100   Time: 25/50   Score: 240
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse
+Emergency Trips Left: 1
+  [;] Control Panel
+  [(] Lift Pass
+Enter command : Location: F3-R4
+Energy: 60/100   Time: 24/50   Score: 260
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse
+Emergency Trips Left: 1
+  [;] Control Panel
+  [(] Lift Pass
+Enter command : Location: F3-R4
+Energy: 59/100   Time: 23/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+  [;] Control Panel
+Enter command : Location: F3-R3
+Energy: 57/100   Time: 22/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+  [~] Cat
+Enter command : Location: F3-R2
+Energy: 54/100   Time: 20/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F3-R1
+Energy: 52/100   Time: 19/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R1
+Energy: 50/100   Time: 18/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R2
+Energy: 48/100   Time: 17/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F1-R3
+Energy: 44/100   Time: 14/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R3
+Energy: 40/100   Time: 11/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F2-R4
+Energy: 38/100   Time: 10/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R4
+Energy: 34/100   Time: 7/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R3
+Energy: 31/100   Time: 5/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R2
+Energy: 29/100   Time: 4/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R1
+Energy: 27/100   Time: 3/50   Score: 280
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+  [^] Cabinet Train Key
+Enter command : the code is correct 
+the cabinet is opened and we found the train key 
+Location: F5-R1
+Energy: 26/100   Time: 2/50   Score: 320
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R2
+Energy: 24/100   Time: 1/50   Score: 320
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+ Nothing in plain sight
+Enter command : Location: F5-R2
+Energy: 24/100   Time: 1/50   Score: 520
+Inventory:  [%] Medical Kit [$] Emergency Access Card [@] Cat Carrier [<] Master Key [*] Fuse [(] Lift Pass
+Emergency Trips Left: 1
+===========================================
+ VICTORY
+===========================================

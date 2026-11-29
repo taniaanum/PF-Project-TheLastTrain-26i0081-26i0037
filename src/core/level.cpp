@@ -27,6 +27,7 @@ bool loadBuildingMap(const char* filename,
                      char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
                      char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                      int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]){
+    (void)filename;
     for(int f = 0; f < NUM_FLOORS; ++f)
     {
         for(int r = 0; r < ROOMS_PER_FLOOR; ++r)
@@ -133,6 +134,7 @@ bool loadInitialState(const char* filename,
 
 bool validateStartingRoom(int startFloor, int startRoom,
                           const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]){
+    (void)horizontalConn;
     if (startFloor < 1 || startFloor > NUM_FLOORS)
         return false;
     if (startRoom < 1 || startRoom > ROOMS_PER_FLOOR)
