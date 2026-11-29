@@ -27,7 +27,7 @@ bool unlockFloor3Door(const char inventory[MAX_INVENTORY_CAPACITY], int inventor
    
    if(hasItem(inventory, inventoryCount, ENT_MASTER_KEY))
     return true;
-    return false ; 
+return false ; 
    
    
    

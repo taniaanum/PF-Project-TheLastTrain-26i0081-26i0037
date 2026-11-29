@@ -9,6 +9,9 @@
 #include<iomanip>
 using namespace std;
 
+const char* SAVE_FILE = "out/savegame.txt";
+const char* SUMMARY_FILE = "out/game_summary.txt";
+
 
 // helper function1 for run simulation
     static void commands()
@@ -104,7 +107,8 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
     playerFloor = chosenfloor;
     playerRoom = chosenroom;
 
-    
+    clearScreen();
+
     // actual simulation loop
     commands();
    bool gameover = false;
@@ -128,7 +132,6 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
       
       else if(stringEquals(command,"help"))
       {
-      cout << " help chosen \n";
       commands();
       }
 
@@ -146,7 +149,11 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
 
       else if(stringEquals(command,"load"))
       {
-      cout << " load chosen \n";
+      if(loadGameStateFromFile(SAVE_FILE,playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,objectives,
+      emergencyTripsLeft,roomEntities,entityCounts))
+        cout << " Saved game loaded";
+      else
+        cout << "No valid saved game found";
       }
 
       else if(stringEquals(command,"collect"))
@@ -224,7 +231,12 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
 
       else if(stringEquals(command,"save"))
       {
-      cout << " save chosen \n";
+      if(saveGameStateToFile(SAVE_FILE,playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,objectives,emergencyTripsLeft,
+      roomEntities,entityCounts))
+      cout << "Game Saved \n";
+      else
+      cout << "Game could not be saved \n";
+      
       }
 
       else if(stringEquals(command,"status"))
@@ -257,6 +269,7 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
         renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
         printHeader("MISSION FAILED");   
       }
+      writeGameSummaryReport(SUMMARY_FILE,score,energy,time,objectives,OBJ_MISSION_WON);
 
 
       }
