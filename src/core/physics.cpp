@@ -153,11 +153,13 @@ bool removeItem(char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, cha
     int pos = -1;
      for(int i=0; i<inventoryCount; i++)
      {
-     {
+     
         if(inventory[i]==itemSymbol) 
+        {
         pos = i;
         break;
-     }
+        }
+     
     }
    if(pos==-1) 
    return false;
