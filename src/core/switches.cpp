@@ -65,7 +65,7 @@ bool verifyCabinetCode(const char* enteredCode, const bool objectives[NUM_OBJECT
 
     else if ( !(stringEquals(enteredCode,"427")))
        {
-        cout << "The code is incorrect";
+        cout << "The code is incorrect \n";
         return false;
        }
     else 

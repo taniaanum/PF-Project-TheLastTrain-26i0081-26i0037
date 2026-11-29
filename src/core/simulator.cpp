@@ -151,9 +151,9 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
       {
       if(loadGameStateFromFile(SAVE_FILE,playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,objectives,
       emergencyTripsLeft,roomEntities,entityCounts))
-        cout << " Saved game loaded";
+        cout << " Saved game loaded \n";
       else
-        cout << "No valid saved game found";
+        cout << "\n";
       }
 
       else if(stringEquals(command,"collect"))
@@ -269,7 +269,7 @@ void runSimulation(int& playerFloor, int& playerRoom,int& energy, int& time, int
         renderDashboard(playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, emergencyTripsLeft);
         printHeader("MISSION FAILED");   
       }
-      writeGameSummaryReport(SUMMARY_FILE,score,energy,time,objectives,OBJ_MISSION_WON);
+      writeGameSummaryReport(SUMMARY_FILE,score,energy,time,objectives,objectives[OBJ_MISSION_WON]);
 
 
       }
@@ -443,7 +443,6 @@ bool handleCollectCommand(char itemSymbol, int currentFloor, int currentRoom,int
     {
      if (addItem(inventory,inventoryCount,itemSymbol))
     {
-        cout << " The item is collected \n";
       removefromroom(currentFloor,currentRoom,roomEntities,entityCount, itemSymbol);
       applyResourceDelta(energy,time,COST_ITEM_PICKUP_ENERGY, COST_ITEM_PICKUP_TIME);
       if (itemSymbol== ENT_MASTER_KEY)
