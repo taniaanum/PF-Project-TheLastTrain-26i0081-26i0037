@@ -1,27 +1,27 @@
 THE LAST TRAIN - GAME SUMMARY
-Result: VICTORY
-Reason: The train was boarded with the passenger and the cat
-Final Score: 520
-Energy left: 24
-Time left: 1
+Result: DEFEAT
+Reason: Time ran out
+Final Score: 0
+Energy left: 25
+Time left: 0
 Objectives:
- - Master Key Collected: YES
- - Clue 4 Collected: YES
- - Clue 2 Collected: YES
- - Clue 7 Collected: YES
- - Cabinet Unlocked: YES
- - Train Key Collected: YES
- - Fuse Collected: YES
- - Fuse Installed: YES
- - Lift Pass Collected: YES
- - Lift 2 Activated: YES
- - Passenger Rescued: YES
- - Cat Carrier Collected: YES
- - Cat Secured in Carrier: YES
- - Train Prepared for Departure: YES
- - Mission Won: YES
- - Mission Failed: NO
+ - Master Key Collected: NO
+ - Clue 4 Collected: NO
+ - Clue 2 Collected: NO
+ - Clue 7 Collected: NO
+ - Cabinet Unlocked: NO
+ - Train Key Collected: NO
+ - Fuse Collected: NO
+ - Fuse Installed: NO
+ - Lift Pass Collected: NO
+ - Lift 2 Activated: NO
+ - Passenger Rescued: NO
+ - Cat Carrier Collected: NO
+ - Cat Secured in Carrier: NO
+ - Train Prepared for Departure: NO
+ - Mission Won: NO
+ - Mission Failed: YES
 Session Audit: 
-Objectives Completed: 14 of 14
-Recomputed Score: 520
+Objectives Completed: 0 of 14
+Recomputed Score: 0
 Score check: MATCH
