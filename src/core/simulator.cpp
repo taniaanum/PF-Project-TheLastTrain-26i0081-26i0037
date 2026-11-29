@@ -489,6 +489,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,int& en
       objectives[OBJ_PASSENGER_RESCUED]=true;
       applyScoreDelta(score,SCORE_RESCUE_PASSENGER);
       applyResourceDelta(energy,time,COST_ITEM_USE_ENERGY,COST_ITEM_USE_TIME);
+      cout << "You treated the passenger. Passenger rescued!\n";
       return true;
     }
     else if ( itemSymbol == ENT_CAT_CARRIER && currentFloor == 3 && currentRoom == 3 && !objectives[OBJ_CAT_SECURED])
@@ -496,6 +497,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,int& en
       objectives[OBJ_CAT_SECURED]=true;
       applyScoreDelta(score,SCORE_SECURE_CAT);
       applyResourceDelta(energy,time,COST_ITEM_USE_ENERGY,COST_ITEM_USE_TIME);
+      cout << "The cat is safe in the carrier.\n";
       return true;
     }
     else if ( itemSymbol == ENT_FUSE && currentFloor == 3 && currentRoom == 4 && !objectives[OBJ_FUSE_INSTALLED])
@@ -503,6 +505,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,int& en
      if (installFuseControlPanel(inventory,inventoryCount,objectives,score))
      {
      applyResourceDelta(energy,time,COST_ITEM_USE_ENERGY,COST_ITEM_USE_TIME);
+     cout << "Fuse installed. Lift 2 has power.\n";
       return true;
      }
      else 
